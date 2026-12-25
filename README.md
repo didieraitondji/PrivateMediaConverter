@@ -1,2 +1,14 @@
 # PrivateMediaConverter
-PrivateMediaConverter est un outil en ligne qui vous permet de faire des conversion de fichier media d'une extension à une autre directement dans votre navigateur sans partager vos fichier avec internet. Tout ce fait sur votre machine. Nous ne copions pas vos fichiers.
+
+Conversion d’images, d’audio et de vidéo **directement dans le navigateur**. Les fichiers restent sur la machine : rien n’est envoyé, rien n’est copié sur un serveur.
+
+La taille maximale d’un fichier est calculée à partir d’une estimation conservative de la mémoire disponible pour l’onglet, afin d’éviter de planter le système.
+
+## Démarrage
+
+```bash
+npm install
+npm run dev
+```
+
+Puis ouvrir l’URL affichée par Vite (en général `http://localhost:5173`).
